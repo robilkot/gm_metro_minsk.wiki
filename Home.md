@@ -23,3 +23,5 @@
 **Отключение освещения на карте** `mat_fullbright 1`
 
 **Просмотр коллизии** `vcollide_wireframe 1`
+
+**Генерация кубмап** `buildcubemaps`
