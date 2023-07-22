@@ -24,4 +24,5 @@
 
 **Просмотр коллизии** `vcollide_wireframe 1`
 
-**Генерация кубмап** `buildcubemaps`
+**Генерация [кубмап](https://developer.valvesoftware.com/w/index.php?title=Cubemaps&uselang=ru)** `buildcubemaps`
+
