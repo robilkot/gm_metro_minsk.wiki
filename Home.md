@@ -11,8 +11,6 @@
 
  Размеры кривых: c1 r6000u c2 r8400u
 
-**Гайд по пользованию гитом (_old but gold_)** [metropack_git_guide_v1.3.docx](https://github.com/robilkot/gm_metro_minsk/files/12136273/metropack_git_guide_v1.3.docx)
-
 **Рефы** [https://yandex.ru/collections/user/bntyrk827cct16fzgfmuhy0zyc/minskoe-metro/](https://yandex.ru/collections/user/bntyrk827cct16fzgfmuhy0zyc/minskoe-metro/)
 
 **Информация про модель в игре** `r_drawmodelstatsoverlay 1`
